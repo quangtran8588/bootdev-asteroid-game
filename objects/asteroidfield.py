@@ -2,8 +2,8 @@ import random
 from collections.abc import Callable
 
 import pygame
-from asteroid import Asteroid
-from constants import (
+from objects.asteroid import Asteroid
+from utils.constants import (
     ASTEROID_KINDS,
     ASTEROID_MAX_RADIUS,
     ASTEROID_MIN_RADIUS,

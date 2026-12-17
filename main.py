@@ -1,12 +1,12 @@
 import sys
 
 import pygame
-from asteroid import Asteroid
-from asteroidfield import AsteroidField
-from constants import SCREEN_HEIGHT, SCREEN_WIDTH
-from logger import log_event, log_state
-from player import Player
-from shot import Shot
+from objects.asteroid import Asteroid
+from objects.asteroidfield import AsteroidField
+from objects.player import Player
+from objects.shot import Shot
+from utils.constants import SCREEN_HEIGHT, SCREEN_WIDTH
+from utils.logger import log_event, log_state
 
 
 def main():
